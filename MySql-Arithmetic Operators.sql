@@ -63,3 +63,27 @@ FROM students;
 SELECT age % 5 AS new_age
 FROM students;
 
+Relational Operators
+
+select * from students
+where age = 22;
+
+select * from students
+where age != 22;
+
+select * from students
+where age > 22;
+
+select * from students
+where age < 22;
+
+select * from students
+where age >= 22;
+
+select * from students
+where age <= 22;
+
+
+
+
+

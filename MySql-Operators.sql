@@ -50,6 +50,7 @@ from students
 where age > 18 and city != 'chennai'; 
 
 -- Special Operators
+-- IN Operator
 
 select * 
 from students
